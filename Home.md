@@ -28,4 +28,9 @@ function anyFunction()
 anyFunction("Hello","World", 42);
 ```
 
+Also this kind of modification could give the possibility to decide which areas of parameters a function is allowed to use. Her comes an another example:
+```javascript
+
+``` 
+
 STILL IN WORK!!
