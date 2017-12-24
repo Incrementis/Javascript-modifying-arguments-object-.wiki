@@ -4,7 +4,7 @@
 
 ***
 
-It is recommended that the Javascript object [_**arguments**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Functions/arguments) shouldn`t be modified, because _**arguments**_ does not completely behave like an array. It is subjucted to **automatic coercion rules** which could make a function`s arguments behaviour hard to predict.
+It is recommended that the Javascript object [_**arguments**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Functions/arguments) shouldn`t be modified, because _**arguments**_ does not completely behave like an array. It is subjucted to **automatic coercion rules** which could make a function's arguments behaviour hard to predict.
 
 A solution to achieve a safe modification could be by using the [_**slice**_](https://github.com/Incrementis/Javascript-slicing-/wiki) method. Here follows an example:
 
