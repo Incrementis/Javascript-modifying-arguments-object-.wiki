@@ -28,7 +28,7 @@ function anyFunction()
 anyFunction("Hello","World", 42);
 ```
 
-Also this kind of modification could give the possibility to decide which areas of parameters a function is allowed to use. Her comes an another example:
+Also this kind of modification could give a function the possibility to decide which areas of parameters are allowed to use. Her comes an another example:
 ```javascript
 function anyFunction(a, b, c, d)
 {
