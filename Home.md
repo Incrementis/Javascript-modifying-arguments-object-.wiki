@@ -60,7 +60,7 @@ The user interaction part should look like the content as seen below by starting
 
 * _B:_ After selecting at least one ingredient, clicking on substance should change its form.
 
-* 🅱️ utton "RESET" will reset all changes.
+* 🅱️ utton "_RESET_" will reset all changes.
 
 The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files(folders "**wiki_images**" and "**PaintNET**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
 
