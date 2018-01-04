@@ -2,6 +2,9 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-slicing-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-save-arguments-into-a-variable-/wiki)
 ***
 
 It is recommended that the Javascript object [_**arguments**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Functions/arguments) shouldn`t be modified, because _**arguments**_ does not completely behave like an array. It is subjucted to **automatic coercion rules** which could make a function's arguments behaviour hard to predict.
